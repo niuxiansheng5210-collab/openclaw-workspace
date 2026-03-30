@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "skills": {
+    "meetings": {
+      "version": "1.0.0",
+      "installedAt": 1774498993158
+    },
+    "feishu-meeting": {
+      "version": "1.0.0",
+      "installedAt": 1774500657751
+    },
+    "nano-banana-pro": {
+      "version": "1.0.1",
+      "installedAt": 1774510562604
+    },
+    "prompt-token-counter": {
+      "version": "1.0.11",
+      "installedAt": 1774510564292
+    },
+    "feishu-bitable": {
+      "version": "1.0.0",
+      "installedAt": 1774511007607
+    },
+    "feishu-task": {
+      "version": "1.0.0",
+      "installedAt": 1774511007773
+    },
+    "feishu-drive": {
+      "version": "1.0.0",
+      "installedAt": 1774511100679
+    },
+    "feishu-calendar": {
+      "version": "1.0.0",
+      "installedAt": 1774511101372
+    },
+    "multi-search-engine": {
+      "version": "2.0.1",
+      "installedAt": 1774851679648
+    }
+  }
+}

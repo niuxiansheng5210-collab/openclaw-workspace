@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "lark-mcp": {
+      "baseUrl": "https://mcp.larkoffice.com/mcp/mcp_vDa9-0PeArGcHe12ojlIiVbifFi2tW_fU2rxKX5lC3ZkUfAXWidc9WoBMeJOF9nwggBeu7Sfgo4"
+    }
+  },
+  "imports": []
+}
